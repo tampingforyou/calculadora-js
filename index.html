@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conta rápida</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(circle at top,#42203a,#101017 65%);color:#fff4f7;font:16px system-ui}
+main{width:min(94vw,380px);padding:22px;background:#19171f;border:1px solid #463442;border-radius:28px;box-shadow:0 24px 65px #09081088}
+header{display:flex;justify-content:space-between;font: bold 13px monospace;letter-spacing:2px;color:#ff91aa}
+output,small{display:block;text-align:right;overflow:auto}
+small{margin-top:36px;color:#d8b6c6;height:22px}
+output{font:42px monospace;padding:8px 0 24px}
+section{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+button{border:0;border-radius:15px;background:#302c39;color:inherit;font:22px system-ui;height:60px;cursor:pointer}
+button:hover,button:focus-visible{filter:brightness(1.35)}
+button:active{transform:scale(.94)}
+button:nth-child(-n+3),button:nth-child(4n){background:#50293e;color:#ffb1c2}
+button:last-child{background:#ff809d;color:#210f17}
+</style>
+<main><header>CONTA RÁPIDA <span>✦</span></header><small></small><output>0</output><section></section></main>
+<script src="conta.js"></script>
+</html>

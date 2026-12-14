@@ -1,0 +1,6 @@
+build/
+*.exe
+*.class
+*.obj
+.vs/
+node_modules/
